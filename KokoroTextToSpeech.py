@@ -12,17 +12,60 @@ logger = logging.getLogger(__name__)
 
 
 AVAILABLE_SPEAKERS = [
-    "af",
-    "af_sarah",
+    "af_heart",
+    "af_alloy",
+    "af_aoede",
     "af_bella",
+    "af_jessica",
+    "af_kore",
     "af_nicole",
+    "af_nova",
+    "af_river",
+    "af_sarah",
     "af_sky",
     "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
     "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
     "bf_emma",
     "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
     "bm_george",
     "bm_lewis",
+    "jf_alpha",
+    "jf_gongitsune",
+    "jf_nezumi",
+    "jf_tebukuro",
+    "jm_kumo",
+    "zf_xiaobei",
+    "zf_xiaoni",
+    "zf_xiaoxiao",
+    "zf_xiaoyi",
+    "zm_yunjian",
+    "zm_yunxi",
+    "zm_yunxia",
+    "zm_yunyang",
+    "ef_dora",
+    "em_alex",
+    "em_santa",
+    "ff_siwis",
+    "hf_alpha",
+    "hf_beta",
+    "hm_omega",
+    "hm_psi",
+    "if_sara",
+    "im_nicola",
+    "pf_dora",
+    "pm_alex",
+    "pm_santa",
 ]
 
 class KokoroTextToSpeech:
@@ -47,8 +90,8 @@ class KokoroTextToSpeech:
         self.node_dir = os.path.dirname(os.path.abspath(__file__))
         comfy_path = os.path.dirname(os.path.dirname(self.node_dir))
         models_path = os.path.join(comfy_path, "models", "Kokorotts")
-        self.model_path = os.path.join(models_path, "kokoro-v0_19.onnx")
-        self.voices_path = os.path.join(models_path, "voices.json")
+        self.model_path = os.path.join(models_path, "kokoro-v1.0.onnx")
+        self.voices_path = os.path.join(models_path, "voices-v1.0.bin")
 
     def _check_files_exist(self):
         """Check if required model and voice files exist"""

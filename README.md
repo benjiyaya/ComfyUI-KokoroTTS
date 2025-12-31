@@ -31,8 +31,8 @@ git clone https://github.com/benjiyaya/ComfyUI-KokoroTTS
 2. Download required model files:
    - Create a folder `Kokorotts` under ComfyUI/models
    - Go to https://huggingface.co/thewh1teagle/Kokoro/tree/main
-   - Download the model 'kokoro-v0_19.onnx' file and save to 'Kokorotts' folder
-   - Download the voices 'voices.json' file and save to 'Kokorotts' folder
+   - Go to https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+   - Download the files  `kokoro-v1.0.onnx` and `voices-v1.0.bin`
    - Place both files in the `ComfyUI/models/Kokorotts` directory
 
 3. Install required Python packages:
@@ -51,17 +51,60 @@ Go to 'ComfyUI_windows_portable' folder
 ## Available Voices
 
 The following voices are available:
-- af (American Female)
-- af_sarah (American Female Sarah)
-- af_bella (American Female Bella)
-- af_nicole (American Female Nicole)
-- af_sky (American Female Sky)
-- am_adam (American Male Adam)
-- am_michael (American Male Michael)
-- bf_emma (British Female Emma)
-- bf_isabella (British Female Isabella)
-- bm_george (British Male George)
-- bm_lewis (British Male Lewis)
+- af_heart
+- af_alloy
+- af_aoede
+- af_bella
+- af_jessica
+- af_kore
+- af_nicole
+- af_nova
+- af_river
+- af_sarah
+- af_sky
+- am_adam
+- am_echo
+- am_eric
+- am_fenrir
+- am_liam
+- am_michael
+- am_onyx
+- am_puck
+- am_santa
+- bf_alice
+- bf_emma
+- bf_isabella
+- bf_lily
+- bm_daniel
+- bm_fable
+- bm_george
+- bm_lewis
+- jf_alpha
+- jf_gongitsune
+- jf_nezumi
+- jf_tebukuro
+- jm_kumo
+- zf_xiaobei
+- zf_xiaoni
+- zf_xiaoxiao
+- zf_xiaoyi
+- zm_yunjian
+- zm_yunxi
+- zm_yunxia
+- zm_yunyang
+- ef_dora
+- em_alex
+- em_santa
+- ff_siwis
+- hf_alpha
+- hf_beta
+- hm_omega
+- hm_psi
+- if_sara
+- im_nicola
+- pf_dora
+- pm_alex
+- pm_santa
 
 ## Usage
 
